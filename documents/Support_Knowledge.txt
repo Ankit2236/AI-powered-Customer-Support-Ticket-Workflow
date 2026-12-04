@@ -1,0 +1,34 @@
+
+BILLING AND PAYMENT SUPPORT
+
+1. Payment Deducted but Order Pending
+If payment has been deducted but the order is still pending, customers should wait for up to 30 minutes. Sometimes payment confirmation takes time.
+
+If the order is still pending after 30 minutes, customers should contact support with their transaction ID.
+
+2. Refund Policy
+If an order is cancelled after successful payment, the refund is generally processed within 5-7 business days.
+
+Refunds are credited to the original payment method.
+
+3. Failed Payment
+If a payment fails but money is deducted, the amount is usually automatically refunded within 5-7 business days.
+
+4. Duplicate Payment
+If a customer is charged twice for the same order, they should contact the billing support team with both transaction IDs.
+
+ACCOUNT SUPPORT
+
+5. Account Login Issues
+If customers cannot log in, they should reset their password using the Forgot Password option.
+
+6. Account Locked
+If an account is locked after multiple incorrect login attempts, customers should contact support for account verification.
+
+TECHNICAL SUPPORT
+
+7. Website Not Working
+Customers should clear their browser cache, refresh the page, and try again.
+
+8. App Crashing
+Customers should update the application to the latest version and restart their device.
